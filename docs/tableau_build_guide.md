@@ -55,6 +55,3 @@ Columns: voucher number, vendor, department, date, amount, test name, detail. Th
 
 **Footnote on the dashboard:** "Public City of Chicago vendor payment data. Exceptions are indicators for follow-up, not findings of error or fraud. Approval thresholds are illustrative."
 
-## Publish
-
-File → Save to Tableau Public. Copy the link into the README, your portfolio project card, and your resume.
