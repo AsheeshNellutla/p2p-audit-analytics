@@ -1,7 +1,5 @@
 # Alteryx Build Guide
 
-This rebuilds the Python pipeline as an Alteryx Designer workflow. Build it yourself so you can explain every tool in an interview. Check your results against the Python outputs: the exception counts per test should match.
-
 **Getting Alteryx:** apply for a free learner license through the Alteryx SparkED program, or use the 30-day free trial of Designer. Once built, consider the free Alteryx Designer Core certification exam.
 
 Save the workflow as `alteryx/p2p_audit_analytics.yxmd` in this repo and add a screenshot of the canvas to `docs/`.
