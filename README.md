@@ -1,5 +1,14 @@
 ## Accounts Payable Audit Analytics: City of Chicago Vendor Payments
 
+### Disclaimer
+
+This project uses the **Payments** dataset published by the **City of Chicago** on its open data portal (data.cityofchicago.org). The data is publicly available and is used here subject to the portal's terms of use. It has not been modified except for the cleaning, filtering, and masking steps documented in the notebooks.
+
+This is an independent, educational project created to demonstrate audit analytics methods. It is **not an audit** and is not affiliated with, endorsed by, or conducted on behalf of the City of Chicago or any other organization.
+
+The tests identify **exceptions**: payments with patterns that would normally be reviewed further. An exception is not a finding of error, fraud, or wrongdoing. Most exceptions are likely to have legitimate explanations that cannot be seen in public data, such as invoices, contracts, approvals, or settlement agreements. **No conclusion about any vendor, payee, or City employee should be drawn from this analysis.**
+
+Payees who appear to be private individuals are masked in the dashboard and exported files. The analysis may contain errors; if you notice one, please open an issue or contact me.
 SOX-style control testing on every City of Chicago vendor payment from 2025 to 2026: duplicate and near-duplicate detection, split-payment and approval-threshold testing, round-dollar analysis, Benford's Law, and vendor risk scoring.
 
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/asheesh.nellutla/viz/p2p_audit_dashboard/APAuditAnalytics)**
