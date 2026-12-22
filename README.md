@@ -1,4 +1,4 @@
-# Accounts Payable Audit Analytics: City of Chicago Vendor Payments
+## Accounts Payable Audit Analytics: City of Chicago Vendor Payments
 
 SOX-style control testing on every City of Chicago vendor payment from 2025 to 2026: duplicate and near-duplicate detection, split-payment and approval-threshold testing, round-dollar analysis, Benford's Law, and vendor risk scoring.
 
