@@ -1,0 +1,8 @@
+test_id,test_name,result,high_priority_amount_millions
+D1,Exact duplicates,10 high-priority pairs,21.2
+D2,Near duplicates,15 high-priority matches,1.75
+S1,Split payments,17 high-priority sets,0.6
+T1,Just below threshold,No clustering found,
+R1,Round dollar,"5,827 vouchers (3.07%)",
+W1,Weekend and holiday,No exceptions,
+BF,Benford's Law,Deviation explained by standardized amounts,
