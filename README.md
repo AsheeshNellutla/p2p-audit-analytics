@@ -123,7 +123,7 @@ Python (pandas, NumPy, SciPy), Jupyter, Tableau Public.
 
 ## Next steps
 
-- Rebuild the pipeline as a repeatable Alteryx workflow for continuous monitoring ([build guide](docs/alteryx_build_guide.md))
+- Rebuild the pipeline as a repeatable Alteryx workflow for continuous monitoring
 - Rerun S1 and T1 with the City's actual approval limits
 - Verify a sample of high-priority exceptions against the City's public payment search, which shows check numbers
 
